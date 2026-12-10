@@ -1,0 +1,18 @@
+{
+  "name": "@idun/altid",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Danish AltID identity presentation and login integration for Idun",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "docs"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsc --noEmit",
+    "test": "bun test",
+    "credentials:check": "bun run scripts/check-credentials.ts"
+  },
+  "dependencies": { "@idun/eudi-verifier": "file:../eudi-verifier", "jose": "^6.0.0" },
+  "devDependencies": { "@types/bun": "^1.3.0", "typescript": "^5.9.3" },
+  "engines": { "node": ">=22" }
+}

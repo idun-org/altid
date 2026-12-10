@@ -1,0 +1,11 @@
+# AltID frontend integration notes
+
+Reference: user-supplied DesignSchemeAltID, service-provider guidelines v1.0, especially pages 7-15 and 25-29. These are implementation notes for a future UI adapter; no browser component is included in this milestone.
+
+Use the exact spelling AltID and approved official logo/icon assets. Do not recreate the logo from the PDF screenshots. The guideline's Danish verification-button wording is “Bekræft med AltID”; it also provides English, Faroese and Greenlandic labels. Use an action appropriate to the task, with Inter Semibold for headings/buttons and Inter Regular for body copy. The preferred button is fully rounded, with alternative corner treatments allowed. Its light-background surface is #0F1925; the dark-background version is white with a #EBEBEB border.
+
+Describe that the wallet receives a request and identify the requesting organisation. Give the user a reminder to check the information they share and an AltID help link to https://borger.dk/altid. The guidelines advise against listing the specific requested data next to the wallet handoff: the wallet consent screen presents those details. These document instructions inform the component design and do not authorize any application changes by themselves.
+
+The design scheme includes generic cross-device QR examples. For this package's PID login use case, the technical profile's same-device redirect/session-binding requirement takes precedence over offering a cross-device login option. QR may later be appropriate for a separate age/proximity integration. If implemented there, preserve both a valid QR quiet zone and the brand guideline's white margins (at least 0.75rem outside and 0.5rem around the icon at a 1rem = 16 CSS pixel baseline); increase those margins whenever the QR standard/module size requires it. Do not place a logo over a code without testing actual scanning.
+
+For any future Svelte adapter: use Svelte 5 runes, `onclick`/`oninput`, semantic elements, accessible names, text or aria-label on every action, and rem sizing except 1px hairline borders. No Tailwind. Keyboard focus, status announcements, cancellation, expiry, failure and retry need deliberate behavior. The palette and layout examples in the PDF do not replace accessibility checks.
