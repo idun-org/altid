@@ -1,6 +1,6 @@
-# @idun/altid
+# @idun-org/altid
 
-Danish AltID identity-presentation and login-flow foundation under Idun, built on `@idun/eudi-verifier`. This is a separate repository from both the generic library and the public Idun website.
+Danish AltID identity-presentation and login-flow foundation under Idun, built on [@idun-org/eudi-verifier](https://github.com/idun-org/eudi-verifier). Source: [@idun-org/altid](https://github.com/idun-org/altid). This is a separate repository from both the generic library and the public Idun website.
 
 ## Current milestone
 
@@ -23,7 +23,7 @@ bun test
 bun run build
 ```
 
-After changing the generic library, rebuild it and run `bun install --force` here to refresh Bun's local dependency copy. Both packages export built ESM JavaScript and declarations. Both remain private until the license, package scope and release process are agreed.
+After changing the generic library, rebuild it and run `bun install --force` here to refresh Bun's local dependency copy. Both packages export built ESM JavaScript and declarations. The GitHub repositories are public; both packages retain `private: true` and remain unpublished while the license, package scope and release process are agreed. Local package names and imports currently use the `@idun` scope.
 
 ## Local credential check
 
@@ -82,4 +82,4 @@ Return HTTP 400 for malformed/cryptographically invalid wallet responses with sa
 - User-supplied **DesignSchemeAltID**, service-provider guidelines v1.0. [UI implementation notes](docs/design.md) record the relevant requirements for the future frontend adapter.
 - [Official AltID integration and test-access page](https://www.digitaliser.dk/altid/vejledninger-altid).
 
-No website content was changed, no remote repositories were created, and no deployment or registry publication is configured.
+No deployment or registry publication is configured.
